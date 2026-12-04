@@ -80,7 +80,7 @@ export const TOPICS = [
   {
     id: 'voting',
     keywords: ['vote', 'voting', 'election', 'psits', 'ballot'],
-    answer: 'The UCLM PSITS Voting System is a real-time digital ballot used by the UCLM CCS department to elect student officers in 2025. Francis built its responsive React voting interface.',
+    answer: 'The UCLM PSITS Voting System is a real-time digital ballot used by the UCLM CCS department to elect student officers in 2026. Francis built its responsive React voting interface.',
   },
 ]
 
