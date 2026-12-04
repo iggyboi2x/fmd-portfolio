@@ -12,6 +12,11 @@ const features = [
   'A friendly mascot that gently nudges the child without exposing any details',
 ]
 
+// The organizer's own write-up of the results, linked as proof of the win.
+const ICS_ANNOUNCEMENT = 'https://www.ics.com.ph/news/ibm-bobathon-at-university-of-cebu-building-applications-with-ai'
+// ICS's own Facebook recap of the Cebu event (a video post).
+const ICS_RECAP = 'https://www.facebook.com/ICS.Official/posts/1714472107357058/'
+
 const teammates = ['Benedict Avenido', 'John Elton Geromo', 'Jaycee Kent Cabansag', 'Alexandre Paquibot']
 
 export default function Awards() {
@@ -32,6 +37,18 @@ export default function Awards() {
               for grooming, threats and harmful sites on a child's PC and alerts the parent in seconds, without
               the screen ever leaving the device.
             </p>
+
+            <blockquote className="award-quote" cite={ICS_ANNOUNCEMENT}>
+              <p>
+                &ldquo;Taking first place was BobEye, a privacy-first tool designed to help protect children from
+                online grooming, threats, and potentially harmful websites.&rdquo;
+              </p>
+              <footer>
+                Integrated Computer Systems, Inc. · Dec 3, 2026 ·{' '}
+                <a href={ICS_ANNOUNCEMENT} target="_blank" rel="noreferrer">Read the announcement ↗</a>{' '}
+                · <a href={ICS_RECAP} target="_blank" rel="noreferrer">Event recap on Facebook ↗</a>
+              </footer>
+            </blockquote>
 
             <ul className="award-features">
               {features.map(f => <li key={f}>{f}</li>)}

@@ -47,6 +47,35 @@
 }
 .award-lede strong { color: var(--ink); }
 
+/* The organizer's announcement, pinned under the story like a press clipping. */
+.award-quote {
+  margin: 1.3rem 0 0;
+  padding: 0.85rem 1.1rem;
+  background: var(--bone-dim);
+  border: 2px solid var(--ink);
+  border-left-width: 6px;
+  border-radius: 6px;
+}
+.award-quote p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  font-style: italic;
+}
+.award-quote footer {
+  margin-top: 0.55rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+.award-quote a {
+  color: var(--blue-deep);
+  font-weight: 700;
+  border-bottom: 2px solid currentColor;
+  white-space: nowrap; /* keep the ↗ with its words */
+  transition: color 0.2s;
+}
+.award-quote a:hover { color: var(--red-deep); }
+
 .award-features {
   list-style: none;
   margin-top: 1.1rem;

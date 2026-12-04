@@ -35,7 +35,7 @@ export const TOPICS = [
   {
     id: 'award',
     keywords: ['award', 'win', 'won', 'hackathon', 'bobathon', 'prize', 'first place', '1st', 'champion', 'competition', 'ibpap', 'hackit', 'finalist'],
-    answer: 'Francis and his team were crowned Champion of the ICS × IBM Bobathon 2026 (Nov 19–20, University of Cebu) with BobEye, a child-safety guardian they built in two days with IBM Bob. He was also a finalist in Can You HackIT: The IBPAP Challenge in Cebu. Both are in the Awards section.',
+    answer: 'Francis and his team were crowned Champion of the ICS × IBM Bobathon 2026 (Nov 19–20, University of Cebu) with BobEye, a child-safety guardian they built in two days with IBM Bob. ICS announced the result on its news page on Dec 3, 2026, and the Awards section links to it. He was also a finalist in Can You HackIT: The IBPAP Challenge in Cebu. Both are in the Awards section.',
   },
   {
     id: 'certs',
